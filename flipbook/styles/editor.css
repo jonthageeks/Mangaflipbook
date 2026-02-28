@@ -1,0 +1,14 @@
+.nav-btn { position: absolute; top: 50%; transform: translateY(-50%); z-index: 10; background: white; border: 1px solid #e5e5e5; padding: 6px; border-radius: 9999px; }
+.nav-btn:hover { background: #000; color: #fff; }
+
+
+.book-perspective { perspective: 1200px; }
+.page-shadow { background: white; border-radius: 16px; box-shadow: 0 15px 30px rgba(0,0,0,0.08); padding: 16px; }
+
+
+.btn { display:inline-flex; align-items:center; gap:6px; font-size: 0.875rem; padding: 6px 10px; border:1px solid #e5e5e5; border-radius:8px; background:white; }
+.btn:disabled { opacity: .5; }
+.btn:hover { background:black; color:white; }
+
+
+.input { width: 100%; border: 1px solid #e5e5e5; border-radius: 8px; padding: 6px 8px; margin-top: 4px; }
